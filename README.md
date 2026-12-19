@@ -2,7 +2,7 @@
 
 A self-hosted static web report documenting the 17-year digital footprint (2009–2026) of **Också Stewart** (`ockfeld` / `element6782`)—a multi-instrumentalist, photographer, and bilingual writer based in San Antonio, Texas.
 
-**Live Site:** [ockfeld.github.io/THE-OCKFELD-REPORT](https://ockfeld.github.io/THE-OCKFELD-REPORT/)
+**Live Site:** [ockfeld.github.io/report](https://ockfeld.github.io/report/)
 
 
 ## Project Structure
