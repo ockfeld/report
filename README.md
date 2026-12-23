@@ -20,9 +20,9 @@ THE-OCKFELD-REPORT/
 ## Overview
 
 - **Core Identity & Alias Matrix** — Handles across active and legacy platforms (`ockfeld`, `element6782`, `meowmix6782`, `GIRfan6782`, `KaedeTsushima`).
-- **Cross-Platform Account Directory** — Links and stats for Yolasite, DeviantArt, SpaceHey, Flickr, GitHub, Instagram, Steam, YouTube, MuseScore, Bandcamp, and Blogger.
+- **Cross-Platform Account Directory** — Links and stats for Yolasite, DeviantArt, SpaceHey, Flickr (including the standalone `browser` JSON mirror), GitHub, Instagram, Steam, YouTube, MuseScore, Bandcamp, and Blogger.
 - **Discography, Collaborators & Music Network** — Releases from Grassware (*Ground State*), DOB-OCK (*DOBSONIAN SYNKOPE*), Trusselina, and the 304 GB offline audio archive catalog.
-- **Chronological Timeline (2009–2026)** — Key milestones from early web pages through the 2026 essays, albums, and GitHub Pages portals.
+- **Chronological Timeline (2009–2026)** — Key milestones from early web pages through the 2026 essays, albums, web tools (`browser`, `itunes`, `flickr-shuffle`), and GitHub Pages portals.
 - **Core Thematic Synthesis** — Notes on anti-curation, data sovereignty, somatic engineering through music, and archival self-preservation.
 
 
